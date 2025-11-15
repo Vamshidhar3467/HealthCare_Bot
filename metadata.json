@@ -1,0 +1,8 @@
+{
+  "name": "AI Medical Assistant Chat",
+  "description": "An advanced, voice-enabled AI medical assistant using Google's Gemini API for intelligent responses and Web Speech API for natural text-to-speech conversion. Features include multilingual support, interactive audio responses, persistent chat history, and the ability to analyze medical reports from uploaded images.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
